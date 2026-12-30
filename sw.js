@@ -1,7 +1,7 @@
 // Keeps this site's own pages, styles, scripts, fonts and pictures in the browser after the first visit,
 // so changing tabs doesn't wait for the network. The version changes with every build, which clears old copies.
-const VERSION = 'jp-963b607de2';
-const CORE = ["./","index.html","funnels.html","automations.html","experience.html","testimonials.html","css/site.css","js/site.js","js/board.js","favicon.svg","fonts/caveat-500.woff2","fonts/caveat-700.woff2","fonts/public-sans.woff2","fonts/anybody.woff2","img/cork.webp","img/funnels/nike-sm.webp","img/funnels/ulap-sm.webp","img/funnels/tina-sm.webp","img/funnels/tanaw-sm.webp","img/workflows/n8n-voice-receptionist.webp","img/workflows/make-real-estate.webp","img/propertycare/poster.webp"];
+const VERSION = 'jp-9ac486be00';
+const CORE = ["./","index.html","funnels.html","automations.html","experience.html","css/site.css","js/site.js","js/board.js","favicon.svg","fonts/caveat-500.woff2","fonts/caveat-700.woff2","fonts/public-sans.woff2","fonts/anybody.woff2","img/cork.webp","img/funnels/nike-sm.webp","img/funnels/ulap-sm.webp","img/funnels/tina-sm.webp","img/funnels/tanaw-sm.webp","img/workflows/n8n-voice-receptionist.webp","img/workflows/make-real-estate.webp","img/propertycare/poster.webp"];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(CORE.map(u => new Request(u, { cache: 'no-cache' })))).then(() => self.skipWaiting()));
 });
