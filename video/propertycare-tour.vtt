@@ -1,0 +1,226 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.440
+This is PropertyCare, a web app for companies that look after buildings.
+
+2
+00:00:04.500 --> 00:00:06.620
+When the air conditioning fails at a clinic
+
+3
+00:00:06.660 --> 00:00:09.500
+or a freezer stops working at a grocery store,
+
+4
+00:00:09.540 --> 00:00:12.540
+somebody has to take the call, send the right technician,
+
+5
+00:00:12.580 --> 00:00:15.590
+and make sure the job gets finished and paid for.
+
+6
+00:00:15.630 --> 00:00:19.430
+Most teams run that on phone calls, spreadsheets, and memory.
+
+7
+00:00:19.470 --> 00:00:22.550
+PropertyCare puts all of it on one screen.
+
+8
+00:00:23.250 --> 00:00:26.920
+This is the control room, and it is the heart of the app.
+
+9
+00:00:26.960 --> 00:00:28.760
+The map is live.
+
+10
+00:00:28.820 --> 00:00:33.720
+Every pin is a site with open work, and the red ones are emergencies.
+
+11
+00:00:33.780 --> 00:00:37.020
+On the left are the jobs that need a decision right now,
+
+12
+00:00:37.060 --> 00:00:38.900
+with the most urgent at the top.
+
+13
+00:00:39.040 --> 00:00:43.500
+On the right is the crew, who is on site, who is driving, and who is free.
+
+14
+00:00:43.540 --> 00:00:47.340
+A manager can see the whole operation in a few seconds,
+
+15
+00:00:47.380 --> 00:00:49.240
+without calling anyone.
+
+16
+00:00:49.940 --> 00:00:52.600
+Every request becomes a work order.
+
+17
+00:00:52.660 --> 00:00:56.620
+When someone reports a problem, the app asks a few simple questions,
+
+18
+00:00:56.660 --> 00:00:58.380
+like “Is water leaking?”
+
+19
+00:00:58.420 --> 00:01:02.620
+or “Is anyone in danger?”, and sets the priority by itself.
+
+20
+00:01:02.660 --> 00:01:06.780
+It also warns the office if the same problem was already reported,
+
+21
+00:01:06.820 --> 00:01:09.460
+so no job gets booked twice.
+
+22
+00:01:09.940 --> 00:01:11.900
+Next comes dispatch.
+
+23
+00:01:11.940 --> 00:01:13.980
+Instead of guessing who to send,
+
+24
+00:01:14.020 --> 00:01:17.110
+the app scores every technician on four things.
+
+25
+00:01:17.170 --> 00:01:20.570
+Their trade skills, their branch, whether they are available,
+
+26
+00:01:20.610 --> 00:01:22.440
+and how busy they already are.
+
+27
+00:01:22.480 --> 00:01:27.560
+The dispatcher sees the best match first and assigns the job in one click.
+
+28
+00:01:27.600 --> 00:01:31.730
+If that would double-book someone, the app says so before it happens.
+
+29
+00:01:32.240 --> 00:01:34.630
+The technician gets the job on their phone.
+
+30
+00:01:34.670 --> 00:01:36.950
+They see the address, the gate code,
+
+31
+00:01:36.990 --> 00:01:41.610
+the client's rules and the spending limit, so nothing is missed on site.
+
+32
+00:01:41.650 --> 00:01:45.670
+They tap to start driving and check in with GPS when they arrive.
+
+33
+00:01:45.710 --> 00:01:48.630
+The job cannot be closed until the photos,
+
+34
+00:01:48.670 --> 00:01:51.730
+the notes and the customer's signature are in.
+
+35
+00:01:52.480 --> 00:01:53.880
+Back in the office.
+
+36
+00:01:53.920 --> 00:01:56.370
+Everything shows up on the map straight away.
+
+37
+00:01:56.510 --> 00:01:59.510
+Which sites have open work, where the emergencies are,
+
+38
+00:01:59.550 --> 00:02:01.530
+and where each technician checked in.
+
+39
+00:02:01.590 --> 00:02:05.870
+Behind the scenes, the app also tracks every deadline promised to a client
+
+40
+00:02:05.910 --> 00:02:08.950
+and alerts the office before one is missed.
+
+41
+00:02:09.680 --> 00:02:11.470
+Clients get their own portal.
+
+42
+00:02:11.510 --> 00:02:14.590
+They can send a new request, follow its progress,
+
+43
+00:02:14.630 --> 00:02:17.950
+and approve an estimate, without phoning the office.
+
+44
+00:02:17.990 --> 00:02:21.270
+Each client only ever sees their own sites.
+
+45
+00:02:22.150 --> 00:02:23.470
+Finally, the money.
+
+46
+00:02:23.510 --> 00:02:26.270
+An approved estimate turns into an invoice.
+
+47
+00:02:26.310 --> 00:02:28.190
+Payments are recorded against it,
+
+48
+00:02:28.230 --> 00:02:31.070
+and the office always knows what has been collected
+
+49
+00:02:31.110 --> 00:02:32.760
+and what is still owed.
+
+50
+00:02:33.520 --> 00:02:35.320
+So that is PropertyCare.
+
+51
+00:02:35.360 --> 00:02:38.280
+One request, followed on one screen,
+
+52
+00:02:38.320 --> 00:02:40.850
+from the first call to the paid invoice.
+
+53
+00:02:40.990 --> 00:02:44.550
+Fewer phone calls, faster response, and nothing forgotten.
+
+54
+00:02:44.590 --> 00:02:47.270
+It was designed, built and deployed
+
+55
+00:02:47.310 --> 00:02:49.800
+from start to finish as a solo project.
+
+56
+00:02:49.840 --> 00:02:51.540
+Thanks for watching.
+
